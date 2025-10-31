@@ -1,0 +1,148 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #222;
+  padding: 40px;
+}
+
+
+body {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 40px 60px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+/* --- img --*/
+img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: right;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+/*--- name --*/ 
+ .dip{
+    text-align: center;
+    color: #1e4d8e;
+    border-bottom: 2px solid #1e4d8e;
+  
+}
+    
+ /*headings*/
+h3 {
+  text-align: center;
+  color: #222;
+}
+
+.name {
+  font-size: 13px;
+  font-weight: 400;
+  text-align: center;
+  margin-top: 10px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* -- Section heading -- */
+section, .section {
+  margin-top: 30px;
+}
+
+section h3, .section h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  color: #1e4d8e;
+  border-bottom: 2px solid #1e4d8e;
+  padding-bottom: 4px;
+}
+
+/* -- p -- */
+p {
+  font-size: 14px;
+  color: #333;
+  margin-top: 8px;
+  text-align: justify;
+}
+
+/* -- subheading--*/
+h4, h5 {
+  color: #2c3e50;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* --ul-- */
+ul {
+  margin: 10px 0 10px 25px;
+}
+
+ul li {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 5px;
+  list-style-type: disc;
+}
+
+/* -- work -- */
+.work h3 {
+  color: #1e4d8e;
+  font-size: 18px;
+}
+
+.work h4 {
+  font-size: 14px;
+  color: #333;
+}
+
+/* -- about -- */
+.about h3 {
+  color: #1e4d8e;
+  font-size: 20px;
+}
+
+.about p {
+  font-size: 14px;
+  color: #444;
+  text-align: justify;
+}
+
+/* -- section */
+.section h5 {
+  font-size: 15px;
+  color: #222;
+  margin-top: 10px;
+}
+
+/* -- details*/
+.section ul li, .work ul li{
+  list-style-type: square;
+}
+
+
+@media screen and (max-width: 600px) {
+  body {
+    padding: 20px;
+  }
+  img {
+    width: 100px;
+    height: 100px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+}
